@@ -49,7 +49,6 @@ public class LaundryTimer extends JFrame {
 		private int initialSeconds; // what was set, for restore on stop
 		private boolean running = false;
 
-		@SuppressWarnings("unused")
 		MachinePanel(String label) {
 			
 			GridBagConstraints gbc = new GridBagConstraints();
